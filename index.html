@@ -115,6 +115,7 @@ body{
 h1,h2,h3{font-family:var(--head); color:var(--ink); margin:0; font-weight:700; letter-spacing:-.02em; line-height:1.12}
 p{margin:0}
 a{color:var(--link); text-decoration:none}
+.nowrap{white-space:nowrap}
 a:hover{text-decoration:underline}
 img,svg{max-width:100%; height:auto; display:block}
 strong{font-weight:700; color:var(--ink)}
@@ -177,7 +178,7 @@ nav a:hover{color:var(--link)}
 /* ---------- generic section ---------- */
 section{padding:46px 0; border-top:1px solid var(--line)}
 @media(min-width:720px){ section{padding:70px 0} }
-section h2{font-size:clamp(1.55rem,3.6vw,2.3rem); max-width:22ch}
+section h2{font-size:clamp(1.55rem,3.6vw,2.3rem); max-width:30ch; text-wrap:balance}
 .intro{margin-top:16px; max-width:62ch}
 
 /* ---------- pine band ---------- */
@@ -287,7 +288,7 @@ footer{padding:26px 0 34px; font-size:.85rem; color:var(--muted); border-top:1px
 <div id="top" class="hero">
   <div class="wrap">
     <div class="kicker">GreenQuest Global</div>
-    <h1>We make bio-energy supply verified, contracted and funded.</h1>
+    <h1>We make <span class="nowrap">bio-energy</span> supply verified, contracted and funded.</h1>
     <p class="lede">
       Supply and credit for the bio-energy value chain. <strong>Verified</strong> and
       <strong>contracted</strong> are the two things that make <strong>funded</strong> possible &mdash;
