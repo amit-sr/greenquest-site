@@ -234,11 +234,13 @@ section h2{font-size:clamp(1.55rem,3.6vw,2.3rem); max-width:22ch}
 /* ---------- how we work ---------- */
 .roles{display:grid; gap:1px; margin-top:32px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden}
 @media(min-width:680px){ .roles{grid-template-columns:repeat(2,1fr)} }
-@media(min-width:1000px){ .roles{grid-template-columns:repeat(3,1fr)} }
 .role{background:var(--surface); padding:20px 22px 22px}
 .role h3{font-size:1rem; letter-spacing:-.012em}
 .role p{font-size:.92rem; color:var(--muted); margin-top:7px}
 .role p b{color:var(--body); font-weight:700}
+.role-us{background:var(--surface-2)}
+.role-us h3{color:var(--link)}
+.step .follow{margin-top:13px}
 .compound{margin-top:28px; max-width:66ch; padding-left:22px; border-left:3px solid var(--gold)}
 .compound p{font-size:1.02rem}
 
@@ -436,6 +438,11 @@ footer{padding:26px 0 34px; font-size:.85rem; color:var(--muted); border-top:1px
             moves a file from declined to approved, and what makes a week-after-week supply
             commitment something a buyer can rely on.
           </p>
+          <p class="follow">
+            We hold that rail for the chain end to end, from the collection point to the plant
+            gate &mdash; one running record of what moved, when, to what specification and who was
+            paid, rather than a report assembled after the fact.
+          </p>
         </div>
       </div>
     </div>
@@ -458,23 +465,15 @@ footer{padding:26px 0 34px; font-size:.85rem; color:var(--muted); border-top:1px
       </div>
       <div class="role">
         <h3>Aggregators and field networks</h3>
-        <p>Reach the farmers and move the material. <b>We do not compete with them.</b></p>
-      </div>
-      <div class="role">
-        <h3>Bureaus and data partners</h3>
-        <p>Build the file on borrowers who do not have one.</p>
-      </div>
-      <div class="role">
-        <h3>Technology and payments</h3>
-        <p>Origination, documentation, disbursement and collection rails.</p>
+        <p>Reach the farmers and move the material.</p>
       </div>
       <div class="role">
         <h3>Buyers and insurers</h3>
         <p>Anchor the offtake and cover the risk on stock in transit.</p>
       </div>
-      <div class="role">
+      <div class="role role-us">
         <h3>GreenQuest</h3>
-        <p>Originates, verifies, monitors &mdash; and <b>holds the record</b>.</p>
+        <p>Originates, verifies and monitors &mdash; and <b>holds the record</b>. Makes a borrower bankable where no credit file exists, and runs the documentation, disbursement and collection rails.</p>
       </div>
     </div>
 
@@ -482,7 +481,7 @@ footer{padding:26px 0 34px; font-size:.85rem; color:var(--muted); border-top:1px
       <p>
         And the record compounds. Every trade that runs through it is underwriting evidence that did
         not exist before &mdash; better terms next season, which brings more supply, which makes the
-        record better. <strong>The moat is the data, not an asset.</strong>
+        record better.
       </p>
     </div>
   </div>
